@@ -1,4 +1,4 @@
-</head>
+</hed>
 
 <body>
 
